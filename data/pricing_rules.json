@@ -1,0 +1,25 @@
+{
+  "company": {
+    "name": "Orbit IT Supplies Pvt Ltd",
+    "tagline": "Sample company for demonstration purposes",
+    "address": "Sheikh Sarai, New Delhi 110017",
+    "email": "sales@example.com",
+    "phone": "+91 00000 00000"
+  },
+  "currency": "INR",
+  "discount_tiers": [
+    {"min_qty": 10, "percent": "3"},
+    {"min_qty": 25, "percent": "5"},
+    {"min_qty": 50, "percent": "8"}
+  ],
+  "gst_percent": "18",
+  "delivery": {"flat_fee": "1500", "free_above": "50000"},
+  "validity_days": 15,
+  "terms": [
+    "All prices are in Indian Rupees (INR).",
+    "GST is charged at 18% on goods and delivery.",
+    "This quotation is valid until the date shown above.",
+    "Delivery within 7 working days of a confirmed purchase order, subject to stock.",
+    "Payment terms: 50% advance, balance on delivery."
+  ]
+}

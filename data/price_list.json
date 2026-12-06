@@ -1,0 +1,27 @@
+{
+  "_note": "Sample catalogue for a fictional IT hardware reseller. Prices are in INR, excluding GST.",
+  "products": [
+    {"sku": "LAP-14", "name": "Business Laptop 14\" (i5, 16 GB, 512 GB SSD)", "unit_price": "58500",
+     "aliases": ["laptop", "notebook", "business laptop"]},
+    {"sku": "LAP-WS", "name": "Developer Workstation Laptop 16\" (i7, 32 GB, 1 TB SSD)", "unit_price": "94900",
+     "aliases": ["workstation laptop", "developer laptop", "developer workstation"]},
+    {"sku": "MON-24", "name": "24\" Full HD IPS Monitor", "unit_price": "9800",
+     "aliases": ["monitor", "display", "screen", "24 inch monitor"]},
+    {"sku": "KBM-CMB", "name": "Wireless Keyboard and Mouse Combo", "unit_price": "1450",
+     "aliases": ["keyboard and mouse", "keyboard mouse", "wireless combo", "keyboard combo"]},
+    {"sku": "RTR-AX", "name": "Wi-Fi 6 Router (AX1800)", "unit_price": "6200",
+     "aliases": ["router", "wifi router", "wi fi router"]},
+    {"sku": "SW-24P", "name": "24-Port Gigabit Network Switch", "unit_price": "11800",
+     "aliases": ["network switch", "switch", "24 port switch", "gigabit switch"]},
+    {"sku": "UPS-1K", "name": "1 kVA Line-Interactive UPS", "unit_price": "7400",
+     "aliases": ["ups", "1 kva ups", "1kva ups"]},
+    {"sku": "CAB-C6", "name": "Cat6 Network Cable (305 m box)", "unit_price": "7900",
+     "aliases": ["cat6 cable", "cat 6 cable", "cat6 box", "cat 6 box", "network cable"]},
+    {"sku": "SSD-2T", "name": "2 TB Portable SSD", "unit_price": "12500",
+     "aliases": ["portable ssd", "external ssd", "2 tb ssd", "2tb ssd", "ssd"]},
+    {"sku": "DOC-UC", "name": "USB-C Docking Station", "unit_price": "8900",
+     "aliases": ["docking station", "dock", "usb c dock", "usb c docking station"]},
+    {"sku": "HDS-NC", "name": "Noise-Cancelling Headset", "unit_price": "3400",
+     "aliases": ["headset", "headphone", "noise cancelling headset"]}
+  ]
+}

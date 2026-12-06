@@ -1,0 +1,3 @@
+# Optional: enables Claude-based enquiry extraction
+-r requirements.txt
+anthropic>=0.40

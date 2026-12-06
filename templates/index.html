@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instant Quotation Generator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <h1>Instant Quotation Generator</h1>
+    <p>Paste a customer enquiry. Get a priced quotation and a PDF in seconds.</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel" aria-labelledby="enquiry-title">
+      <h2 id="enquiry-title">Customer enquiry</h2>
+      <label for="enquiry" class="visually-hidden">Enquiry text</label>
+      <textarea id="enquiry" rows="12" maxlength="5000"
+        placeholder="Paste an email or message, for example: &quot;We need 10 laptops and 5 monitors, delivery to Pune. Contact Asha, asha@example.com&quot;"></textarea>
+      <div class="actions">
+        <button id="generate" class="primary" type="button">Generate quotation</button>
+        <button id="sample" class="secondary" type="button">Use a sample enquiry</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="hint">Reading enquiries with: <strong>{{ "Claude (with rules as fallback)" if ai_enabled else "built-in rules" }}</strong></p>
+
+      <h2 class="spaced">Recent quotations</h2>
+      <ul id="recent" class="recent"><li class="muted">Nothing yet.</li></ul>
+    </section>
+
+    <section class="panel sheet-wrap" aria-labelledby="quote-title">
+      <h2 id="quote-title" class="visually-hidden">Quotation</h2>
+      <div id="empty" class="empty">
+        <p>Your quotation will appear here.</p>
+        <p class="muted">Quantities, discounts, delivery and GST are calculated from the price list.</p>
+      </div>
+      <article id="sheet" class="sheet" hidden></article>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
