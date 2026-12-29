@@ -56,7 +56,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open http://127.0.0.1:5000, click **Use a sample enquiry**, then **Generate quotation**.
+Open [http://127.0.0.1:5000](https://sales-quote-generator.onrender.com/), click **Use a sample enquiry**, then **Generate quotation**.
 
 ### Run the tests
 
